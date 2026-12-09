@@ -1,4 +1,4 @@
-requires 'YAML::Tiny',      '1.76';
+requires 'YAML::Tiny', '1.77';
 requires 'List::MoreUtils', '0.430';
 requires 'Getopt::Long',    '2.58';
 requires 'Readonly', '2.05';
